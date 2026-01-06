@@ -1,0 +1,7 @@
+{
+  "name": "MakeUp - AI Beauty Architect",
+  "description": "A professional-grade AI face scanner that analyzes skin morphology, facial architecture, and chromatic tones to generate personalized makeup and skincare routines.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
